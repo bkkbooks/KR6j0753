@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0753/v1
 canonical_location: https://kanripo.org/bkk/KR6j0753/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 瑜伽集要施食儀軌
   identifiers:
@@ -21,11 +21,11 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6j0753_000.yaml, hash: 'sha256:3d6764465e64632c09d1b636d2b4ed6b71ee4330e109d0f46d839f11639373d1'}
-  - {seq: 1, filename: KR6j0753_001.yaml, hash: 'sha256:bf3b500d9f1f939c0b958920ccf1db645d42e3c7d7c77dd3b3d8f5a101d1c3d0'}
+  - {seq: 0, filename: KR6j0753_000.yaml, hash: 'sha256:13d692efee4bc28a8c8fc7e080085fb1fcc32f1bedac0b14ca00e52d9dbde710'}
+  - {seq: 1, filename: KR6j0753_001.yaml, hash: 'sha256:aaa4fb3cc05c4cc706dc5d4189252eb3c625cfb0448379f4464a3b8ffcea1da1'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6j0753_000.markers.yaml, hash: 'sha256:921ca40f3d9aa148bb1f438583da8888e2a2279ef2fff4fdfd2fa752e68300cb'}
-  - {seq: 1, role: markers, filename: assets/KR6j0753_001.markers.yaml, hash: 'sha256:bd74acded38d3fb0babb76018e171086b5c13d8f601584f25b11bc1b1598d843'}
+  - {seq: 0, role: markers, filename: assets/KR6j0753_000.markers.yaml, hash: 'sha256:032f7b61d40f394891c1761f3ef2dac9ac7b75365cb9b8a7d203f34dd59adf92'}
+  - {seq: 1, role: markers, filename: assets/KR6j0753_001.markers.yaml, hash: 'sha256:0dfe14a433e63476a0396213cc455a96c781ddcbd27fc4aaa6ef69e195113290'}
 table_of_contents:
 - ref:
     seq: 0
@@ -757,4 +757,7 @@ table_of_contents:
   label: 金剛薩埵百字呪
   type: mulu
   level: 1
-hash: sha256:ffc312963be85ebef09e01cea6bfa156ccb29deeb8b7597175e2e5954bc757d3
+hash: sha256:04ea7716718e1dc139c0af320787a1550090c46462d0de70c6d5ef9853738a50
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

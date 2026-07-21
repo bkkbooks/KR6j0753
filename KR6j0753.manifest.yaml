@@ -21,17 +21,17 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6j0753_000.yaml, hash: 'sha256:13d692efee4bc28a8c8fc7e080085fb1fcc32f1bedac0b14ca00e52d9dbde710'}
+  - {seq: 0, filename: KR6j0753_000.yaml, hash: 'sha256:9145e2cb8f58f7e0a2a8b3ffb25198548068220b48118dd29c15072d63fa0818'}
   - {seq: 1, filename: KR6j0753_001.yaml, hash: 'sha256:aaa4fb3cc05c4cc706dc5d4189252eb3c625cfb0448379f4464a3b8ffcea1da1'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6j0753_000.markers.yaml, hash: 'sha256:032f7b61d40f394891c1761f3ef2dac9ac7b75365cb9b8a7d203f34dd59adf92'}
+  - {seq: 0, role: markers, filename: assets/KR6j0753_000.markers.yaml, hash: 'sha256:18736b0c6dbdc7c3e04325dcee956eaec047d52300ddb0079fcaba65f88d9eb9'}
   - {seq: 1, role: markers, filename: assets/KR6j0753_001.markers.yaml, hash: 'sha256:0dfe14a433e63476a0396213cc455a96c781ddcbd27fc4aaa6ef69e195113290'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6j0753_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1080-A
@@ -41,7 +41,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6j0753_X_000-mulu-2
     span:
-    - front
+    - body
     - 0
     - 0
   label: 前文
@@ -51,7 +51,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6j0753_X_000-mulu-3
     span:
-    - front
+    - body
     - 222
     - 222
   label: 曼拏羅
@@ -61,7 +61,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6j0753_X_000-mulu-4
     span:
-    - front
+    - body
     - 225
     - 225
   label: 右手結契指度　左手結契指度
@@ -71,7 +71,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6j0753_X_000-mulu-5
     span:
-    - front
+    - body
     - 274
     - 274
   label: No. 1080-B 瑜伽集要施食儀軌序
@@ -757,7 +757,7 @@ table_of_contents:
   label: 金剛薩埵百字呪
   type: mulu
   level: 1
-hash: sha256:04ea7716718e1dc139c0af320787a1550090c46462d0de70c6d5ef9853738a50
+hash: sha256:524ca8309bab6065a0b5eafc3c4ca179cd78020cf9f767bc6327262ae8d1e953
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
